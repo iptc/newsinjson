@@ -1,19 +1,30 @@
 # ninjs Examples
 
-There are three folders of examples:
+This folder has one folder of examples for the latest version of each ninjs
+branch, and one folder of source XML:
 
-In 2.0 you can find samples with various purposes and from different providers following the 2.0 schema.
-(The providers do not use 2.0 so the samples have been manually converted to illustrate the 2.0 version.)
+- `3.3` holds examples that follow the ninjs 3.3 schema. These include news
+  items, events and planning items. The `collection` subfolder holds an event
+  timeline sample.
+- `2.4` holds examples that follow the ninjs 2.4 schema. The
+  `schema-extension` subfolder shows how a provider can extend the schema.
+- `1.8` holds examples that follow the ninjs 1.8 schema.
+- `NewsML` holds NewsML 1.2 files from Business Wire. We converted them to the
+  `businesswire-newsml-*.json` examples in the other folders.
 
-In 1.4 we have collected samples from various providers to illustrate the 1.4 version of ninjs.
+The examples come from various providers. Most providers do not use these
+exact versions of ninjs, so we converted their samples by hand to show each
+version.
 
-The NewsML folder holds some xml samples that were used for the conversion to ninjs 1.4 and 2.0.
+The unit tests in `validation/python/runtests.py` validate every example
+directly inside the `1.8`, `2.4` and `3.3` folders against the working draft
+of its branch. They do not validate the files in subfolders.
 
+The latest ninjs schemas are available at:
 
-The latest ninjs specification file is available in JSON schema format at
+    https://www.iptc.org/std/ninjs/ninjs-schema_3.3.json
+    https://www.iptc.org/std/ninjs/ninjs-schema_2.4.json
+    https://www.iptc.org/std/ninjs/ninjs-schema_1.8.json
 
-    http://www.iptc.org/std/ninjs/ninjs-schema_2.0.json
-
-The most recent specification for ninjs generation 1 is available at
-
-    http://www.iptc.org/std/ninjs/ninjs-schema_1.4.json
+When a new version is released, the folders are renamed to the new version
+number.
