@@ -10,7 +10,7 @@ where the ninjs objects are stored.
 ## Starting the server
 
 1) Clone or copy this repo to your local machine.
-2) Open a terminal window and move to the `tools/graphql-ninjs` folder.
+2) Open a terminal window and move to the `graphql` folder.
 3) Run `npm install`
 4) Type `npm run dev`
 5) and you should see this line: "Running GraphQL on localhost:4001/graphql"

@@ -3,7 +3,7 @@
   "$id": "http://www.iptc.org/std/ninjs/ninjs-schema_3.3.json#",
   "type": "object",
   "title": "IPTC ninjs - News in JSON - version 3.3",
-  "description": "A news item as JSON object -- copyright 2025 IPTC - International Press Telecommunications Council - www.iptc.org - This document is published under the Creative Commons Attribution 4.0 license, see  http://creativecommons.org/licenses/by/4.0/",
+  "description": "A news item as JSON object -- copyright 2026 IPTC - International Press Telecommunications Council - www.iptc.org - This document is published under the Creative Commons Attribution 4.0 license, see  http://creativecommons.org/licenses/by/4.0/",
   "$defs": {
     "datesObjectType": {
       "type": "object",
