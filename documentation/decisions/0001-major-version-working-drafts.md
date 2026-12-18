@@ -48,6 +48,9 @@ are siblings, not a stack, so the committee can accept any combination.
 The approved numbered files stay in place and stay unchanged. Each working
 draft differs from its source only in `$id` and `title`.
 
+Record 0006 amends this rule. It permits a cosmetic correction to an approved
+numbered file.
+
 ## Consequences
 
 - A contributor adds a candidate change to the working draft of each branch

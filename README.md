@@ -6,8 +6,12 @@ ninjs - News in JSON
 ninjs is [http://www.iptc.org/](IPTC)'s standard for describing news
 content in JSON format.
 
-The ninjs JSON Schema is available in this repository and at
-http://www.iptc.org/std/ninjs/ninjs-schema_2.0.json
+The ninjs JSON Schemas are available in the `specification` folder of this
+repository. The latest version of each branch is published at:
+
+- ninjs 3.3: https://www.iptc.org/std/ninjs/ninjs-schema_3.3.json
+- ninjs 2.4: https://www.iptc.org/std/ninjs/ninjs-schema_2.4.json
+- ninjs 1.8: https://www.iptc.org/std/ninjs/ninjs-schema_1.8.json
 
 More extensive documentation, created from the source files in the
 documentation folder in this repository, can be found at
@@ -55,7 +59,7 @@ properties now use "camelCase".
 The 3.0 version of ninjs was approved by the IPTC Standards Committee in
 October 2024. The latest in the series is 3.3, approved in October 2026.
 
-Versions 1.7, 2.2 and 3.1, approved in October 2025, add the "resources"
+Versions 1.7, 2.3 and 3.2, approved in October 2025, add the "resources"
 array to "renditions" in all versions of ninjs.
 
 Versions 1.8, 2.4 and 3.3, approved in October 2026, add two properties to
@@ -104,8 +108,9 @@ We automatically run unit tests on every commit using CircleCI. The
 badge above the title on this page indicates the current status of the
 unit tests.
 
-Additionaly the same unit test suite can be run via Javascript with the following:
+Additionally, the same unit test suite can be run via JavaScript with the following:
 
+    cd validation
     npm install
     npm test
 
