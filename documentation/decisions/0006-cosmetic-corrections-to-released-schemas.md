@@ -1,6 +1,6 @@
 # 0006. Allow cosmetic corrections to released schemas
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-18
 - Pull request: #261
 - Branches: 1.x, 2.x, 3.x
@@ -59,6 +59,10 @@ not vote. The rule must define "cosmetic" narrowly, because each
 Option 3. This record amends the sentence in record 0001 that released files
 stay unchanged.
 
+This record is a working group rule. The working group decides it. The
+committee votes on proposed changes to the public standard, not on the
+rules of the working group.
+
 A cosmetic correction to a released file is permitted when all of these
 conditions are true:
 
@@ -102,11 +106,11 @@ not cosmetic.
 
 ## Open questions
 
-1. Does the committee accept this rule, or is a decision of the working group
-   sufficient for a change to the release process?
-2. Does the working group report each correction to the committee at the
+1. Does the working group report each correction to the committee at the
    next meeting?
 
 ## Committee outcome
 
-Date, decision, link to the minutes, release.
+- Decision: Accepted by the working group. The approval of pull request #261
+  records the decision. The committee does not vote on a working group
+  rule.

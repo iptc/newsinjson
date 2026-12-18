@@ -45,6 +45,11 @@ next free number.
 When the committee decides, update the status and complete the
 "Committee outcome" section. Link to the minutes.
 
+The committee votes on proposed changes to the public standard. A record
+that changes only a rule of the working group needs no committee vote. The
+working group decides it, and the approval of the pull request records the
+decision.
+
 ## Template
 
 ```markdown

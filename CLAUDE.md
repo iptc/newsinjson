@@ -28,7 +28,7 @@ Release history: 1.7/2.3/3.2 (Oct 2025, rendition `resources`); 1.8/2.4/3.3
   a numbered file** once released. Errata go through the committee. The one
   exception is a cosmetic correction to a `description` value that keeps
   the meaning, such as a typo or the copyright year. It needs working
-  group approval (decision 0006, status Proposed). `ninjs-schema_v1-rc.json`,
+  group approval (decision 0006). `ninjs-schema_v1-rc.json`,
   `_v2-rc.json`, `_v3-rc.json` = **working drafts**, one per major line.
 - `validation/test_suite/<X.Y>/should_pass|should_fail/` — tests for each
   release. `validation/test_suite/1`, `/2`, `/3` — tests for candidate changes
@@ -64,7 +64,8 @@ Release history: 1.7/2.3/3.2 (Oct 2025, rendition `resources`); 1.8/2.4/3.3
 4. Write a decision record in `documentation/decisions/NNNN-title.md` in the
    same PR if the change adds/removes/renames a property, changes a
    type/cardinality/constraint, diverges from NewsML-G2, or changes process.
-   Check open PRs before picking a number (0004 is taken by draft PR #251).
+   Check open PRs before picking a number. Do not use 0004: closed PR #251
+   (`aiInfo`) used it.
 5. There are **no dev schemas any more** (removed by 0005). Don't recreate
    `ninjs-schema-dev_*` files or `*_dev` test folders.
 
@@ -129,8 +130,8 @@ CI: CircleCI (`.circleci/config.yml`) runs only the Python tests.
   subfolders (`schema-extension/`, `collection/`).
 - Decision 0003 mentions `examples/2.3/schema-extension/`; it's now under
   `2.4`. Records are historical — leave them as written.
-- Draft PR #251 (`aiInfo`, decision 0004) predates 0005 and still edits dev
-  schemas — needs rebasing onto the working-draft-only layout.
+- PR #251 (`aiInfo`, decision 0004) is closed. It predates 0005 and edits
+  dev schemas. A new `aiInfo` PR must use the working-draft-only layout.
 - Dependabot PRs against `validation/` npm deps are open periodically.
 - `javascript.sh` always exits 0, also when a test fails. Read its output;
   do not use its exit status as a gate.
