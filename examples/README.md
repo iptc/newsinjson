@@ -4,13 +4,14 @@ This folder has one folder of examples for the latest version of each ninjs
 branch, and one folder of source XML:
 
 - `3.3` holds examples that follow the ninjs 3.3 schema. These include news
-  items, events and planning items. The `collection` subfolder holds an event
-  timeline sample.
+  items and events. The `collection` subfolder holds an event timeline
+  sample.
 - `2.4` holds examples that follow the ninjs 2.4 schema. The
   `schema-extension` subfolder shows how a provider can extend the schema.
 - `1.8` holds examples that follow the ninjs 1.8 schema.
-- `NewsML` holds NewsML 1.2 files from Business Wire. We converted them to the
-  `businesswire-newsml-*.json` examples in the other folders.
+- `NewsML` holds four NewsML 1.2 files from Business Wire. The
+  `businesswire-newsml-*.json` examples in the other folders are conversions
+  of these files. `1.8` has all four. `2.4` and `3.3` have two.
 
 The examples come from various providers. Most providers do not use these
 exact versions of ninjs, so we converted their samples by hand to show each

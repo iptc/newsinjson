@@ -16,6 +16,7 @@ one of these things:
 - It changes how the working group edits, tests or releases the schema.
 
 A typographical fix or a change to a description only does not need a record.
+Record 0006 gives the conditions for such a fix in a released schema file.
 
 ## Files
 

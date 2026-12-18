@@ -59,7 +59,7 @@ properties now use "camelCase".
 The 3.0 version of ninjs was approved by the IPTC Standards Committee in
 October 2024. The latest in the series is 3.3, approved in October 2026.
 
-Versions 1.7, 2.2 and 3.1, approved in October 2025, add the "resources"
+Versions 1.7, 2.3 and 3.2, approved in October 2025, add the "resources"
 array to "renditions" in all versions of ninjs.
 
 Versions 1.8, 2.4 and 3.3, approved in October 2026, add two properties to

@@ -26,14 +26,17 @@ Release history: 1.7/2.3/3.2 (Oct 2025, rendition `resources`); 1.8/2.4/3.3
 
 - `specification/` — `ninjs-schema_<X.Y>.json` = approved releases. **Never edit
   a numbered file** once released. Errata go through the committee. The one
-  exception is cosmetic text that can't affect validation, such as the
-  copyright year in `description` (agreed with Brendan in Dec 2026). `ninjs-schema_v1-rc.json`, `_v2-rc.json`,
-  `_v3-rc.json` = **working drafts**, one per major line.
+  exception is a cosmetic correction to a `description` value that keeps
+  the meaning, such as a typo or the copyright year. It needs working
+  group approval (decision 0006, status Proposed). `ninjs-schema_v1-rc.json`,
+  `_v2-rc.json`, `_v3-rc.json` = **working drafts**, one per major line.
 - `validation/test_suite/<X.Y>/should_pass|should_fail/` — tests for each
   release. `validation/test_suite/1`, `/2`, `/3` — tests for candidate changes
   against the working drafts (currently empty: `.gitkeep` only).
 - `validation/python/runtests.py` — canonical test runner (CI runs this).
-- `validation/javascript.sh` — same tests via `ajv`; run from `validation/`.
+- `validation/javascript.sh` — a subset of the tests via `ajv`; run from
+  `validation/`. It tests the numbered schemas only: no working drafts and
+  no User Guide examples.
 - `documentation/IPTC-NinJS-Guidelines.adoc` — User Guide source;
   `documentation/index.html` is the **generated, committed** output.
   `documentation/includes/examples/<X.Y>/` are included into the guide and
@@ -82,7 +85,11 @@ malformed `date-time` string passes. Make `should_fail` tests use a wrong
    `test_all_passing…`/`test_failing…` for the new version, add it to
    `test_simplest_instance`, and bump `EXAMPLE_FILES_FOLDER_*` and
    `DOCUMENTATION_EXAMPLES_FOLDER_*`. `latest_N_x_schema` stays pointed at
-   the working drafts.
+   the working drafts. Also add the new X.Y to the version tuple in each
+   working-draft test: `test_all_passing…_against_N_schema` (append it
+   before `'N'`) and `test_failing…_against_N_schema` (replace the old
+   latest release). A folder that is not in a tuple is skipped with no
+   error.
 4. `javascript.sh`: add a section for each new version (it tests numbered
    schemas, not the drafts).
 5. `git mv` `examples/<old>` → `examples/<new>` and
@@ -90,7 +97,7 @@ malformed `date-time` string passes. Make `should_fail` tests use a wrong
    `$schema` values inside examples if they name the version.
 6. User Guide: update `:revnumber:`, intro/version sections, include paths,
    property tables ("Added in ninjs …"), then regenerate `index.html`.
-7. Update `README.md`, `validation/README.md`, generator
+7. Update `README.md`, `examples/README.md`, `validation/README.md`, generator
    (`ninjs_generator.js` version/schema URLs, `index.html` headings).
 8. Set decision records to Accepted and fill in "Committee outcome".
 9. After merge, IPTC publishes the schemas at
@@ -125,9 +132,8 @@ CI: CircleCI (`.circleci/config.yml`) runs only the Python tests.
 - Draft PR #251 (`aiInfo`, decision 0004) predates 0005 and still edits dev
   schemas — needs rebasing onto the working-draft-only layout.
 - Dependabot PRs against `validation/` npm deps are open periodically.
-- Untracked scratch in the repo root (`ninjs3.3.zip`, `ninjs32.zip`,
-  `johan-example.json`, `partMeta.xml`, `protobufs/ninjs21.proto`) — not
-  part of the repo; don't commit them.
+- `javascript.sh` always exits 0, also when a test fails. Read its output;
+  do not use its exit status as a gate.
 
 ## Conventions
 

@@ -22,24 +22,29 @@ properties defined in ninjs. Mainly useful during development of the schemas.
 * Install Python 3
 * From a command line, run
 
-    $ pip3 install -r validation/python/requirements.txt
-    $ validation/python/runtests.py
+```sh
+pip3 install -r validation/python/requirements.txt
+validation/python/runtests.py
+```
 
 This will run each of the files in the test suite against the ninjs 1.x, 2.x
 and 3.x schemas.
 
 # JavaScript validator (using ajv)
 
-The script at `validation/javascript.sh` runs the same tests using the
-JavaScript `ajv` validator.
+The script at `validation/javascript.sh` runs a subset of the tests using
+the JavaScript `ajv` validator. It does not test the working drafts.
 
 ## Running the JavaScript test suite
 
 * Install npm
 * From a command line, run
-    $ cd validation/
-    $ npm i
-    $ npm run test
+
+```sh
+cd validation/
+npm i
+npm run test
+```
 
 # License
 
